@@ -1,0 +1,923 @@
+
+/* =====================================
+   1 KAKAK 15 PONAKAN
+   MINIMALIST VINTAGE SCRAPBOOK
+===================================== */
+
+/* 1. PENGATURAN DASAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --cream: #f3eee5;
+    --paper: #faf8f2;
+    --black: #242320;
+    --gray: #77736d;
+    --line: #d6d0c5;
+}
+
+body {
+    background: var(--cream);
+    color: var(--black);
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+/* 2. HEADER */
+
+.header {
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: clamp(110px, 16vw, 180px);
+    height: auto;
+    display: block;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: clamp(15px, 3vw, 40px);
+}
+
+.nav-menu a {
+    color: var(--black);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* 3. COVER / HERO */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 20px;
+    background-color: var(--paper);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            rgba(80,70,50,0.025) 4px
+        );
+}
+
+
+
+/* AREA KONTEN COVER */
+
+.hero-content {
+    max-width: 850px;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+
+    background: transparent;
+    padding: clamp(30px, 5vw, 65px);
+
+    border: none;
+    box-shadow: none;
+    clip-path: none;
+}
+
+
+/* GARIS DEKORASI */
+
+.hero-line {
+    width: 100%;
+    max-width: 500px;
+    height: 2px;
+    background: var(--black);
+    margin: 30px auto;
+}
+
+/* RESPONSIVE COVER */
+
+@media (max-width: 767px) {
+
+    .hero {
+        padding: 45px 15px;
+    }
+
+    .hero-content {
+        padding: 35px 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 58px);
+    }
+
+    .hero h2 {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+}
+
+
+.eyebrow,
+.section-label {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 9vw, 100px);
+    line-height: 1.05;
+    font-weight: bold;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    display: block;
+}
+
+.hero-line {
+    width: 100%;
+    max-width: 500px;
+    height: 2px;
+    background: var(--black);
+    margin: 30px auto;
+}
+
+.hero h2 {
+    font-size: clamp(18px, 3vw, 28px);
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.tagline {
+    font-style: italic;
+    font-size: clamp(17px, 2.5vw, 23px);
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: var(--gray);
+    font-size: 15px;
+}
+
+.explore-button {
+    display: inline-block;
+    background: var(--black);
+    color: white;
+    padding: 14px 32px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.explore-button:hover {
+    background: #666158;
+    transform: translateY(-3px);
+}
+
+.hero-decoration {
+    position: absolute;
+    bottom: 25px;
+    right: 5%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: var(--gray);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero-decoration span:first-child {
+    font-size: 30px;
+}
+
+/* 4. INTRO */
+
+.intro {
+    max-width: 1100px;
+    margin: auto;
+    padding: 90px 25px;
+    text-align: center;
+}
+
+.intro h2,
+.simple-section h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.intro > p:not(.section-label) {
+    color: var(--gray);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+    text-align: left;
+}
+
+.category-card {
+    padding: 35px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--black);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.category-card span,
+.category-card strong {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.category-card h3 {
+    font-size: 32px;
+    margin: 20px 0 10px;
+}
+
+.category-card p {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+/* 5. BAGIAN LAIN */
+
+.simple-section {
+    text-align: center;
+    padding: 80px 20px;
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+}
+
+.simple-section > p:last-child {
+    color: var(--gray);
+}
+
+/* 6. FOOTER */
+
+footer {
+    padding: 30px 20px;
+    background: var(--black);
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* 7. RESPONSIVE TABLET */
+
+@media (max-width: 1023px) {
+    .hero {
+        min-height: 570px;
+    }
+
+    .category-grid {
+        gap: 15px;
+    }
+}
+
+/* 8. RESPONSIVE MOBILE */
+
+@media (max-width: 767px) {
+
+    .nav-container {
+        padding: 12px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--paper);
+        padding: 20px;
+        flex-direction: column;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 70px 22px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero-decoration {
+        right: 15px;
+        bottom: 12px;
+        font-size: 9px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        padding: 25px;
+    }
+
+    .intro {
+        padding: 65px 20px;
+    }
+}
+
+
+/* =================================
+   MOBILE BOTTOM NAVIGATION
+================================= */
+
+@media (max-width: 767px) {
+
+    /* Beri ruang untuk navigasi bawah */
+    body {
+        padding-bottom: 65px;
+    }
+
+    /* Sembunyikan hamburger */
+    .menu-toggle {
+        display: none;
+    }
+
+    /* Navigasi tetap di bawah layar */
+    .nav-menu {
+        display: flex;
+        position: fixed;
+
+        top: auto;
+        bottom: 0;
+        left: 0;
+
+        width: 100%;
+
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+
+        gap: 3px;
+
+        padding: 10px 5px
+            calc(10px + env(safe-area-inset-bottom));
+
+        background: var(--paper);
+
+        border-top: 1px solid var(--line);
+        border-bottom: none;
+
+        box-shadow: 0 -3px 12px rgba(0,0,0,0.05);
+
+        z-index: 999;
+    }
+
+    /* Tulisan navigasi */
+    .nav-menu a {
+        flex: 1;
+        text-align: center;
+        font-size: 11px;
+        padding: 8px 2px;
+        white-space: nowrap;
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+}
+
+
+/* =====================================
+   PAPER TEXTURE EFFECT
+===================================== */
+
+/* Tekstur lembut seluruh halaman */
+
+body {
+    background-color: #f3eee5;
+
+    background-image:
+        radial-gradient(
+            rgba(90, 80, 65, 0.07) 0.5px,
+            transparent 0.5px
+        );
+
+    background-size: 5px 5px;
+}
+
+/* Tekstur pada cover */
+
+.hero {
+    background-color: #faf8f2;
+
+    background-image:
+        radial-gradient(
+            rgba(100, 90, 75, 0.08) 0.6px,
+            transparent 0.6px
+        ),
+        linear-gradient(
+            120deg,
+            rgba(255,255,255,0.5),
+            transparent 60%
+        );
+
+    background-size: 6px 6px, 100% 100%;
+}
+
+/* Efek kertas pada kartu */
+
+.category-card {
+    background-color: #faf8f2;
+
+    background-image:
+        radial-gradient(
+            rgba(100, 90, 75, 0.05) 0.5px,
+            transparent 0.5px
+        );
+
+    background-size: 5px 5px;
+}
+
+/* Bayangan lembut */
+
+.category-card:hover {
+    box-shadow:
+        4px 7px 18px rgba(50, 40, 30, 0.08);
+}
+
+/* Pastikan tekstur tidak mengganggu HP */
+
+@media (max-width: 767px) {
+
+    .hero {
+        background-size: 7px 7px, 100% 100%;
+    }
+
+}
+
+
+/* =====================================
+   FAMILY PHOTO STICKER DESIGN
+===================================== */
+
+.photo-sticker {
+    position: absolute;
+
+    width: 85px;
+    height: 100px;
+
+    background: #e8e4dc;
+    border: 5px solid #fff;
+
+    box-shadow:
+        2px 5px 12px rgba(0,0,0,0.18);
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    color: #777;
+}
+
+/* Foto asli nantinya */
+
+.photo-sticker img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+/* Posisi foto desktop */
+
+.sticker-1 { top: 12%; left: 5%; transform: rotate(-12deg); }
+.sticker-2 { top: 8%; left: 40%; transform: rotate(7deg); }
+.sticker-3 { top: 14%; right: 5%; transform: rotate(12deg); }
+.sticker-4 { bottom: 12%; left: 8%; transform: rotate(8deg); }
+.sticker-5 { bottom: 8%; right: 38%; transform: rotate(-10deg); }
+.sticker-6 { bottom: 12%; right: 5%; transform: rotate(9deg); }
+
+/* Ukuran foto smartphone */
+
+@media (max-width: 767px) {
+
+    .photo-sticker {
+        width: 48px;
+        height: 58px;
+        border-width: 3px;
+        font-size: 7px;
+    }
+
+}
+
+
+/* =====================================
+   9. KATALOG PENGINAPAN JOGJA
+===================================== */
+
+.catalog-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 85px 30px;
+    text-align: center;
+}
+
+.catalog-section h2 {
+    font-size: clamp(30px, 5vw, 46px);
+    margin-bottom: 12px;
+}
+
+.catalog-description {
+    color: var(--gray);
+    margin-bottom: 45px;
+}
+
+/* SUSUNAN KARTU */
+
+.villa-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    text-align: left;
+}
+
+/* KARTU PENGINAPAN */
+
+.villa-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.villa-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+/* AREA FOTO */
+
+.villa-photo {
+    height: 230px;
+    background-color: #e8e2d8;
+    background-image:
+        radial-gradient(
+            rgba(100, 90, 75, 0.08) 0.6px,
+            transparent 0.6px
+        );
+    background-size: 6px 6px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #77736d;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* INFORMASI PENGINAPAN */
+
+.villa-info {
+    padding: 25px;
+}
+
+.villa-number {
+    color: var(--gray);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.villa-info h3 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.villa-price {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.villa-info > p:not(.villa-number):not(.villa-price) {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* LINK DETAIL */
+
+.detail-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--black);
+    text-decoration: none;
+    border-bottom: 1px solid var(--black);
+    padding-bottom: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.detail-link:hover {
+    color: var(--gray);
+}
+
+/* TAMPILAN SMARTPHONE */
+
+@media (max-width: 767px) {
+
+    .catalog-section {
+        padding: 60px 20px;
+    }
+
+    .villa-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .villa-photo {
+        height: 190px;
+    }
+
+    .villa-info {
+        padding: 22px;
+    }
+
+    .villa-info h3 {
+        font-size: 24px;
+    }
+}
+
+
+/* =====================================
+   10. HALAMAN DETAIL PENGINAPAN
+===================================== */
+
+.detail-page {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 30px 100px;
+}
+
+.detail-page h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.detail-subtitle {
+    color: var(--gray);
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+/* FOTO UTAMA PENGINAPAN */
+
+.detail-photo {
+    width: 100%;
+    min-height: 380px;
+    background-color: #e8e2d8;
+    background-image:
+        radial-gradient(
+            rgba(100, 90, 75, 0.08) 0.6px,
+            transparent 0.6px
+        );
+    background-size: 6px 6px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--gray);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    border: 1px solid var(--line);
+}
+
+/* INFORMASI PENGINAPAN */
+
+.detail-information {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    padding: 35px;
+    margin-top: 35px;
+}
+
+.detail-information h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.detail-information p {
+    color: var(--gray);
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* TAMPILAN HP */
+
+@media (max-width: 767px) {
+
+    .detail-page {
+        padding: 45px 20px 90px;
+    }
+
+    .detail-photo {
+        min-height: 230px;
+    }
+
+    .detail-information {
+        padding: 25px 20px;
+    }
+
+    .detail-information h2 {
+        font-size: 23px;
+    }
+}
+
+
+/* =====================================
+   11. TABEL HARGA
+===================================== */
+
+.price-table {
+    margin: 25px 0;
+    border-top: 1px solid var(--line);
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 5px;
+    border-bottom: 1px solid var(--line);
+}
+
+.price-row span {
+    color: var(--gray);
+}
+
+.price-row strong {
+    color: var(--black);
+    text-align: right;
+}
+
+.price-note {
+    background: #f1ede5;
+    padding: 18px 20px;
+    margin-top: 20px;
+}
+
+.price-note p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   12. DAFTAR FASILITAS
+===================================== */
+
+.facility-list {
+    list-style: none;
+    margin: 20px 0 30px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.facility-list li {
+    padding: 12px 15px;
+    background: #f1ede5;
+    border: 1px solid var(--line);
+    color: var(--black);
+    font-size: 14px;
+}
+
+.facility-list li::before {
+    content: "— ";
+    color: var(--gray);
+}
+
+@media (max-width: 767px) {
+    .facility-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================
+   13. KARTU TRANSPORTASI
+===================================== */
+
+.transport-grid .villa-card {
+    padding: 10px;
+}
+
+.transport-grid .villa-info {
+    padding: 25px;
+}
+
+.transport-grid .villa-info h3 {
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.transport-grid .villa-price {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.transport-grid .villa-info > p:not(.villa-number):not(.villa-price) {
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   14. JARAK NAVIGASI SECTION
+===================================== */
+
+.catalog-section,
+.simple-section {
+    scroll-margin-top: 120px;
+}
