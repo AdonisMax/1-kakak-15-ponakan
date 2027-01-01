@@ -2187,3 +2187,274 @@ section,
     }
 
 }
+
+
+/* =================================
+   UPCOMING SCHEDULE
+================================= */
+
+.upcoming-section {
+    padding: 75px 8%;
+    background: var(--cream);
+}
+
+.upcoming-section > h2,
+.upcoming-section > .section-label,
+.upcoming-description {
+    text-align: center;
+}
+
+.upcoming-description {
+    color: var(--gray);
+    margin: 15px auto 40px;
+}
+
+.upcoming-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 850px;
+    margin: 0 auto;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    box-shadow: 5px 7px 18px rgba(36, 35, 32, 0.08);
+    color: var(--black);
+    text-decoration: none;
+    transform: rotate(-0.5deg);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.upcoming-card:hover {
+    transform: rotate(0deg) translateY(-5px);
+    box-shadow: 8px 12px 22px rgba(36, 35, 32, 0.12);
+}
+
+
+.upcoming-card-image {
+    min-height: 280px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+
+    background-color: #d8d0c1;
+    background-image:
+        radial-gradient(
+            circle at 20% 25%,
+            rgba(255,255,255,0.18) 0 1px,
+            transparent 2px
+        ),
+        radial-gradient(
+            circle at 75% 65%,
+            rgba(80,65,45,0.08) 0 1px,
+            transparent 2px
+        );
+
+    background-size: 18px 18px, 23px 23px;
+}
+
+.upcoming-card-image span {
+    display: inline-block;
+    color: #fffdf7;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-align: center;
+    line-height: 1.8;
+    padding: 13px 20px;
+    border: 1px solid rgba(255,253,247,0.65);
+    transform: rotate(-2deg);
+}
+
+
+.upcoming-card-content {
+    padding: 35px;
+}
+
+.upcoming-number {
+    color: var(--gray);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.upcoming-card-content h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 18px 0 25px;
+}
+
+.upcoming-details {
+    border-top: 1px solid var(--line);
+    margin-bottom: 25px;
+}
+
+.upcoming-details p {
+    padding: 12px 0;
+    margin: 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+}
+
+.upcoming-details span {
+    display: block;
+    color: var(--gray);
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.upcoming-card-content > strong {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.collections-section {
+    padding-top: 75px;
+}
+
+
+/* MOBILE */
+@media (max-width: 767px) {
+
+    .upcoming-section {
+        padding: 55px 20px;
+    }
+
+    .upcoming-card {
+        grid-template-columns: 1fr;
+        transform: none;
+    }
+
+    .upcoming-card-image {
+        min-height: 190px;
+    }
+
+    .upcoming-card-content {
+        padding: 25px;
+    }
+
+    .collections-section {
+        padding-top: 55px;
+    }
+
+}
+
+
+
+/* =================================
+   TRIP PREPARATION CENTER
+   COMPACT SCRAPBOOK STYLE
+================================= */
+
+.preparation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.preparation-card {
+    position: relative;
+    padding: 25px 28px;
+    min-height: 220px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    box-shadow: 3px 5px 12px rgba(36, 35, 32, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.preparation-card:nth-child(odd) {
+    transform: rotate(-0.4deg);
+}
+
+.preparation-card:nth-child(even) {
+    transform: rotate(0.4deg);
+}
+
+.preparation-card:hover {
+    transform: translateY(-4px) rotate(0deg);
+    box-shadow: 5px 8px 16px rgba(36, 35, 32, 0.10);
+}
+
+.preparation-number {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #b7aa96;
+    margin-bottom: 12px;
+}
+
+.preparation-label {
+    margin: 0 0 9px;
+    color: var(--gray);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.preparation-card h3 {
+    margin: 0 0 12px;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.preparation-card > p:not(.preparation-label) {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.coming-soon {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 7px 11px;
+    border: 1px solid var(--line);
+    color: var(--gray);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* MOBILE */
+@media (max-width: 767px) {
+
+    .preparation-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 28px;
+    }
+
+    .preparation-card {
+        min-height: auto;
+        padding: 23px 24px;
+    }
+
+    .preparation-number {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .preparation-card h3 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* =================================
+   UPCOMING FAMILY TRIP - PAGE INTRO
+================================= */
+
+body:has(.preparation-grid) .simple-section {
+    padding-top: 55px;
+    padding-bottom: 45px;
+}
+
+@media (max-width: 767px) {
+    body:has(.preparation-grid) .simple-section {
+        padding-top: 45px;
+        padding-bottom: 35px;
+    }
+}

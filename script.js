@@ -169,23 +169,25 @@ if (menuToggle && navMenu) {
 
     }).join("");
 
+
     // Mengisi hamburger menu
     navMenu.innerHTML = `
         <p class="menu-label">MAIN MENU</p>
 
         <a href="index.html"
-           class="${currentPage === "index.html" ? "active" : ""}">
+        class="${currentPage === "index.html" ? "active" : ""}">
             Home
         </a>
 
-        <a href="index.html#catatan">
-            Travel Notes
+        <a href="index.html#upcoming">
+            Upcoming Schedule
         </a>
 
         <p class="menu-label">OUR COLLECTIONS</p>
 
         ${collectionLinks}
     `;
+
 
 
     /* =====================================
