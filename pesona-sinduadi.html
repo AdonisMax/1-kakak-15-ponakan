@@ -21,12 +21,23 @@
                      alt="1 Kakak 15 Ponakan">
             </a>
 
-            <nav class="nav-menu">
+            <nav class="nav-menu" id="navMenu">
+
+                <p class="menu-label">MAIN MENU</p>
+
                 <a href="index.html">Home</a>
-                <a href="index.html#penginapan-jogja">Trip Jogja</a>
-                <a href="index.html#glamping">Glamping</a>
-                <a href="index.html#catatan">Catatan</a>
+                <a href="index.html#catatan">Travel Notes</a>
+
+                <p class="menu-label">OUR COLLECTIONS</p>
+
+                <a href="trip-jogja.html" class="active">01 — Trip Jogja</a>
+                <a href="glamping.html">02 — Glamping</a>
+
             </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
 
         </div>
     </header>
@@ -42,7 +53,25 @@
         </p>
 
         <div class="detail-photo">
-            FOTO PENGINAPAN MENYUSUL
+            <img src="./assets/images/jogja/pesona-sinduadi1.jpg"
+                alt="Tampak luar Pesona Sinduadi">
+        </div>
+
+        <!-- GALERI FOTO -->
+        <div class="detail-gallery">
+
+            <img src="./assets/images/jogja/pesona-sinduadi2.jpg"
+                alt="Foto Pesona Sinduadi 2">
+
+            <img src="./assets/images/jogja/pesona-sinduadi3.jpg"
+                alt="Foto Pesona Sinduadi 3">
+
+            <img src="./assets/images/jogja/pesona-sinduadi4.jpg"
+                alt="Foto Pesona Sinduadi 4">
+
+            <img src="./assets/images/jogja/pesona-sinduadi5.jpg"
+                alt="Foto Pesona Sinduadi 5">
+
         </div>
 
         <section class="detail-information">
@@ -114,14 +143,15 @@
             </a>
 
 
-            <a href="index.html#penginapan-jogja"
-               class="detail-link">
+            <a href="trip-jogja.html" class="detail-link">
                 ← Kembali ke Pilihan Penginapan
             </a>
 
         </section>
 
     </main>
+
+    <script src="./script.js"></script>
 
 </body>
 </html>

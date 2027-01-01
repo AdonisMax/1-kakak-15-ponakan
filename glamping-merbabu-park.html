@@ -22,12 +22,24 @@
                      alt="Logo 1 Kakak 15 Ponakan">
             </a>
 
-            <nav class="nav-menu">
-                <a href="index.html#home">Home</a>
-                <a href="index.html#penginapan-jogja">Trip Jogja</a>
-                <a href="index.html#glamping" class="active">Glamping</a>
-                <a href="index.html#catatan">Catatan</a>
+            <nav class="nav-menu" id="navMenu">
+
+                <p class="menu-label">MAIN MENU</p>
+
+                <a href="index.html">Home</a>
+                <a href="index.html#catatan">Travel Notes</a>
+
+                <p class="menu-label">OUR COLLECTIONS</p>
+
+                <a href="trip-jogja.html">01 — Trip Jogja</a>
+                <a href="glamping.html">02 — Glamping</a>
+                <a href="trip-solo.html">03 — Trip Solo</a>
+
             </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
 
         </div>
     </header>
@@ -40,7 +52,7 @@
 
         <h1>Glamping Merbabu Park Kopeng</h1>
 
-        <p class="catalog-description">
+        <p class="detail-subtitle">
             Beragam pilihan tenda untuk menikmati suasana alam
             di kawasan Merbabu Park Kopeng.
         </p>
@@ -54,7 +66,9 @@
             <h2>Dome Tent</h2>
 
             <div class="detail-photo">
-                FOTO DOME TENT MENYUSUL
+                <img
+                    src="./assets/images/glamping/glamping-merbabu-park1.jpg"
+                    alt="Kopeng Gunungsari">
             </div>
 
             <p><strong>Kapasitas:</strong> 3 orang</p>
@@ -86,7 +100,9 @@
             <h2>Base M</h2>
 
             <div class="detail-photo">
-                FOTO BASE M MENYUSUL
+                <img
+                    src="./assets/images/glamping/glamping-merbabu-park2.jpg"
+                    alt="Kopeng Gunungsari">
             </div>
 
             <p><strong>Kapasitas:</strong> 2–4 orang</p>
@@ -124,7 +140,9 @@
             <h2>Arpenaz 4.1 & 4.2</h2>
 
             <div class="detail-photo">
-                FOTO ARPENAZ 4.1 & 4.2 MENYUSUL
+                <img
+                    src="./assets/images/glamping/glamping-merbabu-park3.jpg"
+                    alt="Kopeng Gunungsari">
             </div>
 
             <p><strong>Kapasitas:</strong> 2–4 orang</p>
@@ -162,9 +180,10 @@
             <h2>Air Second</h2>
 
             <div class="detail-photo">
-                FOTO AIR SECOND MENYUSUL
+                <img
+                    src="./assets/images/glamping/glamping-merbabu-park4.jpg"
+                    alt="Kopeng Gunungsari">
             </div>
-
             <p><strong>Kapasitas:</strong> 2–4 orang</p>
 
             <h3>Harga</h3>
@@ -200,7 +219,9 @@
             <h2>Landwolf</h2>
 
             <div class="detail-photo">
-                FOTO LANDWOLF MENYUSUL
+                <img
+                    src="./assets/images/glamping/glamping-merbabu-park5.jpg"
+                    alt="Kopeng Gunungsari">
             </div>
 
             <p><strong>Kapasitas:</strong> 2–4 orang</p>
@@ -248,7 +269,7 @@
 
 
         <!-- KEMBALI -->
-        <a href="index.html#glamping" class="detail-link">
+        <a href="glamping.html" class="detail-link">
             ← Kembali ke Pilihan Glamping
         </a>
 
@@ -265,6 +286,8 @@
         <p>Together, Let's Make More Memories!</p>
 
     </footer>
+
+    <script src="./script.js"></script>
 
 </body>
 </html>

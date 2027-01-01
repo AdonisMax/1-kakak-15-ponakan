@@ -21,12 +21,23 @@
                      alt="1 Kakak 15 Ponakan">
             </a>
 
-            <nav class="nav-menu">
+            <nav class="nav-menu" id="navMenu">
+
+                <p class="menu-label">MAIN MENU</p>
+
                 <a href="index.html">Home</a>
-                <a href="index.html#penginapan-jogja">Trip Jogja</a>
-                <a href="index.html#glamping">Glamping</a>
-                <a href="index.html#catatan">Catatan</a>
+                <a href="index.html#catatan">Travel Notes</a>
+
+                <p class="menu-label">OUR COLLECTIONS</p>
+
+                <a href="trip-jogja.html" class="active">01 — Trip Jogja</a>
+                <a href="glamping.html">02 — Glamping</a>
+
             </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
 
         </div>
     </header>
@@ -42,7 +53,25 @@
         </p>
 
         <div class="detail-photo">
-            FOTO PENGINAPAN MENYUSUL
+            <img src="./assets/images/jogja/je-homestay1.jpg"
+                alt="Tampak luar JE Homestay">
+        </div>
+
+        <!-- GALERI FOTO -->
+        <div class="detail-gallery">
+
+            <img src="./assets/images/jogja/je-homestay2.jpg"
+                alt="JE Homestay foto 2">
+
+            <img src="./assets/images/jogja/je-homestay3.jpg"
+                alt="JE Homestay foto 3">
+
+            <img src="./assets/images/jogja/je-homestay4.jpg"
+                alt="JE Homestay foto 4">
+
+            <img src="./assets/images/jogja/je-homestay5.jpg"
+                alt="JE Homestay foto 5">
+
         </div>
 
         <section class="detail-information">
@@ -117,9 +146,7 @@
 
             <br><br>
 
-            <a href="index.html#penginapan-jogja"
-               class="detail-link">
-
+            <a href="trip-jogja.html" class="detail-link">
                 ← Kembali ke Pilihan Penginapan
 
             </a>
@@ -127,6 +154,8 @@
         </section>
 
     </main>
+
+    <script src="./script.js"></script>
 
 </body>
 </html>
