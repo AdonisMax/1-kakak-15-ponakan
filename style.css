@@ -2138,3 +2138,52 @@ html {
     }
 }
 
+/* =====================================
+   GLOBAL MOBILE WIDTH FIX
+===================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Pastikan konten tidak melewati layar */
+main,
+section,
+.header,
+.footer {
+    max-width: 100%;
+}
+
+/* Khusus layar HP */
+@media (max-width: 767px) {
+
+    .hero,
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .family-collage {
+        max-width: 100%;
+    }
+
+}
