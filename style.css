@@ -2467,13 +2467,13 @@ body:has(.preparation-grid) .simple-section {
 
 
 /* =================================
-   SAMUDRA GLAMP — COMPACT CATALOG
+   SAMUDRA GLAMP — RESPONSIVE CATALOG
 ================================= */
 
 .samudra-gallery {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px;
+    gap: 24px;
     max-width: 1050px;
     margin: 35px auto 0;
 }
@@ -2481,7 +2481,7 @@ body:has(.preparation-grid) .simple-section {
 .samudra-package {
     min-width: 0;
     margin: 0;
-    padding: 12px;
+    padding: 14px;
     background: var(--paper);
     border: 1px solid var(--line);
     box-shadow: 3px 5px 12px rgba(36, 35, 32, 0.06);
@@ -2499,61 +2499,101 @@ body:has(.preparation-grid) .simple-section {
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
-    height: auto;
     object-fit: cover;
     object-position: center;
     background: #f3eee5;
 }
 
 .samudra-package figcaption {
-    padding: 12px 4px 5px;
+    padding: 13px 4px 4px;
     font-family: Georgia, serif;
-    font-size: 17px;
+    font-size: 18px;
     font-weight: bold;
     color: var(--black);
+    text-align: center;
 }
 
 .samudra-package .package-price {
-    margin: 7px 4px 3px;
-    font-size: 16px;
+    margin: 8px 4px 3px;
+    font-size: 17px;
     font-weight: bold;
+    text-align: center;
 }
 
 .samudra-package .package-capacity {
-    margin: 0 4px 12px;
+    margin: 0 4px 14px;
     color: var(--gray);
-    font-size: 13px;
+    font-size: 14px;
+    text-align: center;
 }
 
 .package-details {
     border-top: 1px solid var(--line);
-    padding-top: 12px;
+    padding-top: 10px;
+    text-align: left;
 }
 
 .package-details h4 {
-    margin: 12px 0 5px;
+    margin: 13px 0 6px;
     font-family: Georgia, serif;
-    font-size: 14px;
+    font-size: 15px;
+    text-align: center;
 }
 
 .package-details ul {
     margin: 0;
-    padding-left: 18px;
+    padding-left: 20px;
     color: var(--gray);
-    font-size: 12px;
-    line-height: 1.65;
+    font-size: 13px;
+    line-height: 1.55;
 }
 
+.package-details li {
+    padding-left: 2px;
+    margin-bottom: 3px;
+}
+
+/* MOBILE */
 @media (max-width: 767px) {
+
     .samudra-gallery {
         grid-template-columns: 1fr;
-        gap: 20px;
-        margin-top: 25px;
+        gap: 22px;
+        width: 100%;
+        padding: 0 14px;
+        margin-top: 24px;
     }
 
     .samudra-package {
-        padding: 10px;
-        transform: none;
+        padding: 12px;
+        transform: none !important;
+    }
+
+    .samudra-package img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .samudra-package figcaption {
+        font-size: 17px;
+    }
+
+    .samudra-package .package-price {
+        font-size: 16px;
+    }
+
+    .samudra-package .package-capacity {
+        font-size: 13px;
+    }
+
+    .package-details h4 {
+        font-size: 14px;
+    }
+
+    .package-details ul {
+        font-size: 13px;
+        line-height: 1.5;
     }
 }
 
