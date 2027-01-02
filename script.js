@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     revealElements.forEach(function (element, index) {
 
-        element.classList.add("fade-in-up");
+        element.classList.add("fade-in-up", "will-reveal");
 
         if (
             element.classList.contains("category-card") ||
@@ -45,13 +45,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
             entries.forEach(function (entry) {
 
-                if (entry.isIntersecting) {
+            if (entry.isIntersecting) {
 
-                    entry.target.classList.add("is-visible");
+                entry.target.classList.add("is-visible");
+                entry.target.classList.remove("will-reveal");
 
-                    observer.unobserve(entry.target);
+                observer.unobserve(entry.target);
 
-                }
+            }
 
             });
 
